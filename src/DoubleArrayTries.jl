@@ -1,6 +1,6 @@
 module DoubleArrayTries
 
-using StringViews
+using StringViews: StringView
 using OffsetArrays
 
 export DoubleArrayTrie, lookup, decode,
